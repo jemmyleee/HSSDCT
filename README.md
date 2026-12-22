@@ -1,6 +1,6 @@
 # HSSDCT: Factorized Spatial-Spectral Correlation for Hyperspectral Image Fusion
 
-[![arXiv](https://img.shields.io/badge/arXiv-Paper-<COLOR>.svg)](LINK_TO_ARXIV)
+[![arXiv](https://img.shields.io/badge/arXiv-2602.00490-b31b1b.svg)](https://arxiv.org/abs/2602.00490)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch 2.0+](https://img.shields.io/badge/pytorch-2.0+-orange.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -54,7 +54,7 @@ Extensive experiments demonstrate that HSSDCT achieves **state-of-the-art perfor
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/HSSDCT.git
+git clone https://github.com/jemmyleee/HSSDCT.git
 cd HSSDCT
 
 # Create a virtual environment (optional but recommended)
